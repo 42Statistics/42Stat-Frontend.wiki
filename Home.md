@@ -17,7 +17,7 @@
 - 배포 자동화 원리 및 수동 배포 방법
 
 # 현재 상황 이해하기
-> 2023.08.18. 최신화하였습니다.
+> 2023.08.18. 최신화.
 
 - 프론트엔드 로드맵
 - 리팩토링하고 싶은 것들
@@ -25,7 +25,7 @@
 
 # 공식문서 모음
 
-> 한국어 버전이 있는 경우 한국어 버전의 링크를 담았습니다.
+> 한국어 버전이 있는 경우 한국어 버전의 링크를 담았어요.
 
 - React : <https://ko.react.dev/reference/react>
 - TypeScript : <https://www.typescriptlang.org/docs/handbook/intro.html>
