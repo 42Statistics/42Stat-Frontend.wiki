@@ -1,7 +1,7 @@
 42Stat 프론트엔드에 기여하기 전 **반드시** 읽어주세요! 
 
 # 프로젝트 개요
-- 라우팅 구조
+- [라우팅 구조](https://github.com/42Statistics/42Stat-Frontend/wiki/%EB%9D%BC%EC%9A%B0%ED%8C%85-%EA%B5%AC%EC%A1%B0)
 - [폴더 구조](https://github.com/42Statistics/42Stat-Frontend/wiki/%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0)
 - [기술 스택](https://github.com/42Statistics/42Stat-Frontend/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 
