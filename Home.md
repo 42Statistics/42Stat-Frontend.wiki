@@ -2,7 +2,7 @@
 
 # 프로젝트 개요
 - 라우팅 구조
-- 폴더 구조
+- [폴더 구조](https://github.com/42Statistics/42Stat-Frontend/wiki/%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0)
 - 기술 스택
 
 # 컨벤션
