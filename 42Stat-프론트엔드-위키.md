@@ -1,0 +1,28 @@
+42Stat 프론트엔드에 기여하기 전 **반드시** 읽어주세요! 
+
+# 프로젝트 개요
+- 라우팅 구조
+- 폴더 구조
+- 기술 스택
+
+# 컨벤션
+- 코드 컨벤션
+- 커밋 컨벤션
+- 깃허브 사용 규칙
+
+# 팁
+- 반응형 대시보드의 원리
+- Codegen 사용법
+
+# 공식문서 모음
+
+> 한국어 버전이 있는 경우 한국어 버전의 링크를 담았습니다.
+
+- React : <https://ko.react.dev/reference/react>
+- TypeScript : <https://www.typescriptlang.org/docs/handbook/intro.html>
+- GraphQL : <https://graphql.org/learn/>
+- Apollo Client(React) : <https://www.apollographql.com/docs/react/>
+- GraphQL Codegen : <https://the-guild.dev/graphql/codegen/docs/getting-started>
+- ApexCharts : <https://apexcharts.com/docs/installation/>
+- Jotai : <https://jotai.org/docs/introduction>
+- Vite : <https://ko.vitejs.dev/guide/why.html>
