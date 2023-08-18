@@ -7,7 +7,7 @@
 
 # 컨벤션
 - 코드 컨벤션
-- 커밋 컨벤션
+- [커밋 컨벤션](https://github.com/42Statistics/42Stat-Frontend/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - 깃허브 사용 규칙
 - 일하는 방식
 
