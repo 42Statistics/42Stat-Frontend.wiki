@@ -13,7 +13,7 @@
 
 # 팁
 - 반응형 대시보드 원리
-- Codegen 사용법
+- [Codegen 사용법](https://github.com/42Statistics/42Stat-Frontend/wiki/Codegen-%EC%82%AC%EC%9A%A9%EB%B2%95)
 - 배포 자동화 원리 및 수동 배포 방법
 
 # 현재 상황 이해하기
