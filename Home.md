@@ -6,7 +6,7 @@
 - [기술 스택](https://github.com/42Statistics/42Stat-Frontend/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 
 # 컨벤션
-- 코드 컨벤션
+- [코드 컨벤션](https://github.com/42Statistics/42Stat-Frontend/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [커밋 컨벤션](https://github.com/42Statistics/42Stat-Frontend/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [깃허브 사용 규칙](https://github.com/42Statistics/42Stat-Frontend/wiki/%EA%B9%83%ED%97%88%EB%B8%8C-%EC%82%AC%EC%9A%A9-%EA%B7%9C%EC%B9%99)
 
