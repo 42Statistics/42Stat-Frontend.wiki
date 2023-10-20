@@ -18,8 +18,3 @@
 - 배포 자동화 원리 및 수동 배포 방법 (내부 문서)
 - [Docker 오류 대처](https://github.com/42Statistics/42Stat-Frontend/wiki/Docker-%EC%98%A4%EB%A5%98-%EB%8C%80%EC%B2%98)
 
-# 현재 상황 이해하기
-> 2023.08.18. 최신화.
-
-- 프론트엔드 로드맵
-- 리팩토링하고 싶은 것들
